@@ -136,7 +136,9 @@ async def upload(m: Message):
         await m.answer("Diqqat: fayldan matn olinmadi (skaner qilingan PDF bo'lishi mumkin). "
                        "Matnli PDF yoki DOCX yuboring.")
     else:
-        await m.answer(f"Tayyor! {chunks} bo'lak qo'shildi. Jami: {len(store.list_docs())} hujjat.")
+        await m.answer(f"Tayyor! {chunks} bo'lak qo'shildi. Jami: {len(store.list_docs())} hujjat."
+                       + ("" if os.getenv("DATA_DIR") else "\n\nEslatma: bepul serverda yuklangan fayl qayta "
+                          "ishga tushganda o'chadi. Doimiy saqlash uchun uni GitHub'dagi documents/ papkasiga qo'shing."))
 
 
 # ---------------- savol-javob

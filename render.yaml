@@ -2,7 +2,7 @@ services:
   - type: web
     name: kasbiy-talim-bot
     runtime: python
-    plan: starter            # doimiy disk uchun kerak (free rejada disk yo'q)
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
     healthCheckPath: /
@@ -13,9 +13,3 @@ services:
         sync: false
       - key: ADMIN_IDS
         sync: false
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: bot-data
-      mountPath: /var/data
-      sizeGB: 1

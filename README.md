@@ -39,6 +39,7 @@ python bot.py
 2. Render → New → Blueprint → repo'ni tanlang (`render.yaml` avtomatik o'qiladi).
 3. `TELEGRAM_BOT_TOKEN`, `ANTHROPIC_API_KEY`, `ADMIN_IDS` qiymatlarini kiriting.
 
-`render.yaml` Starter rejasini va 1 GB doimiy diskni ishlatadi — Telegram orqali yuklangan
-hujjatlar qayta ishga tushganda yo'qolmasligi uchun. Free rejada disk yo'q: u holda hujjatlarni
-faqat `documents/` papkasi orqali qo'shing.
+Render **Free** rejasida doimiy disk yo'q: Telegram orqali yuklangan hujjatlar keyingi
+qayta ishga tushishgacha ishlaydi, keyin o'chadi. Doimiy hujjatlarni `documents/` papkasiga
+qo'yib GitHub'ga push qiling — Render avtomatik qayta joylaydi. Free rejada bot 15 daqiqa
+jim tursa uxlaydi, keyingi birinchi javob ~1 daqiqa kechikishi mumkin.
