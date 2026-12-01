@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: kasbiy-talim-bot
+    runtime: python
+    plan: starter            # doimiy disk uchun kerak (free rejada disk yo'q)
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: bot-data
+      mountPath: /var/data
+      sizeGB: 1
